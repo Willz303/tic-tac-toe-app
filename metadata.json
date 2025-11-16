@@ -1,0 +1,5 @@
+{
+  "name": "React Tic Tac Toe",
+  "description": "A clean and modern Tic Tac Toe game where you play against a computer opponent. Features a sleek UI with a dark mode toggle.",
+  "requestFramePermissions": []
+}
